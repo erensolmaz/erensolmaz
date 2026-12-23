@@ -18,7 +18,7 @@
 | Project | What it is | Made with |
 |---|---|---|
 | 🏮 LanternGG | Social app for gamers: Riot ID login, ranks, player search, chat | `React Native` `Firebase` |
-| ✍️ InkSpire | Writing platform with an AI assistant and timed challenges | `React` `Genkit` `Gemini` |
+| ✍️ [InkSpire](https://ink-spire-indol.vercel.app) | Writing platform with an AI assistant and timed challenges | `React` `Firebase` `Gemini` |
 | 🌿 [Leaf_Disease_Identification](https://github.com/erensolmaz/Leaf_Disease_Identification) | Finds the leaf in a photo, then classifies the disease with a CNN | `Python` |
 | 🧠 [Machine-Learning](https://github.com/erensolmaz/Machine-Learning) | Decision tree, random forest, MLP and k-means from scratch | `Python` |
 | 🖼️ [image_processing_application](https://github.com/erensolmaz/image_processing_application) | Desktop image editor with filters, thresholding and histograms | `Python` `PyQt5` |
